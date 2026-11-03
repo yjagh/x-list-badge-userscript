@@ -1,19 +1,19 @@
 // ==UserScript==
 // @name         X List 成员标注
 // @namespace    yjli.x.listbadge
-// @version      1.20261030.1930
+// @version      1.20261103.1930
 // @description  浏览 x.com 时，给 List 1890215711097974970 中的成员：头像加圆环、@用户名后加 ★ 徽章
 // @match        https://x.com/*
 // @match        https://twitter.com/*
 // @run-at       document-idle
 // @grant        none
-// @x-list-hash  b33ee6266ed9e174
+// @x-list-hash  f5e6f27414f30bba
 // @x-list-generator  3
 // @license      MIT
 // ==/UserScript==
 //
 // 本文件由自动任务根据 X List 成员名单生成，请勿手改。
-// 名单：147 个成员，更新于 2026-10-30 19:30
+// 名单：148 个成员，更新于 2026-11-03 19:30
 
 (function () {
     'use strict';
@@ -141,6 +141,7 @@
         "ed270bce58ae9d85ae8966c87c1c2d435418d56d39f11e4f4591f4c648d3f628",
         "e5ae07f9f1d8e14e53a64ca5fe59f50eef825feed9e972a0fb676fb11e922eb6",
         "d575b3e1d56906edc42c27a1c3127d1360e90226cef21dddfdebe1dbbb7245da",
+        "5d7fbf825a501c4106909bf1cb235ca338ba99809b357cbc6b51761b3aa83459",
         "348f99ef0eb9425840374e7fabcdf681bc3ffa1fe5059358eb0e9b2273c1ea83",
         "0bccc8b7fd538a433914eb8e6832fe2a1ce3e75a349d15be647294e589e3b98e",
         "fbd1a58cd2373e8330c5dcd41f6212bffb335b0149ed5d5a4823e3160509d74f",
