@@ -1,19 +1,19 @@
 // ==UserScript==
 // @name         X List 成员标注
 // @namespace    yjli.x.listbadge
-// @version      1.20261108.1930
+// @version      1.20261115.1930
 // @description  浏览 x.com 时，给 List 1890215711097974970 中的成员：头像加圆环、@用户名后加 ★ 徽章
 // @match        https://x.com/*
 // @match        https://twitter.com/*
 // @run-at       document-idle
 // @grant        none
-// @x-list-hash  4ae49832461e9c84
+// @x-list-hash  23692553ad110fc3
 // @x-list-generator  3
 // @license      MIT
 // ==/UserScript==
 //
 // 本文件由自动任务根据 X List 成员名单生成，请勿手改。
-// 名单：145 个成员，更新于 2026-11-08 19:30
+// 名单：145 个成员，更新于 2026-11-15 19:30
 
 (function () {
     'use strict';
@@ -129,6 +129,7 @@
         "552bf92758bc79ce248c17dc879a93ba8c990631e16a12ac0984decb91635ead",
         "07829b7ea9563edeb59500d4a814d2c1dbeb4580f0a665f2cddfd6765cf092e7",
         "52c1a7e77cce757e1f31d4d84951bd8d46505dca660e22f3991724c2b81b5ea5",
+        "6c8b7b2902ff6d0e2428dfeb5d3da96f3f22d20589e2c1cb4f1f14da450f5aae",
         "2e06f81b2c709b979a5f88413f3faeb115af0ecf5f3fc82d3761a1870cf6d85f",
         "40d3399153322b32ce7467c7308d77927fdf84f925e46d14f7337e1cca9ce1b7",
         "5fd2d156fa6d3a90fc5fdb3f645b4ed3ab6f55e52f8efba909793fb6590bc75d",
@@ -155,7 +156,6 @@
         "e923be23eaa4233b172f31c36caafba077dee278f569805f7eab40836af48098",
         "7a044f67ac5242da4e3ed72645449c268de5547df700df94acf663a75975990c",
         "27204a40309f87b12b8a27e0ef117e4be6bf421ee1aacbb4bd75435ea82f730a",
-        "0824aa019dae498d470d35ab2ec3d24b6ffd6a6337bee976b1dd8c207c0415ef",
         "28bb25230bb2895518bb84bcb4f73f8a4e0e7de132347684d94fed98bc1b81ce",
         "09b91695ece2a26b98b9da0c717ca1ab29221e772e8a0cb4d791caa7109830d4",
         "3c47cf04466aaf07d33debfec0806d0453df344811c4d22deaa42e7d596ba937",
