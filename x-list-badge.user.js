@@ -1,24 +1,25 @@
 // ==UserScript==
 // @name         X List 成员标注
 // @namespace    yjli.x.listbadge
-// @version      1.20261115.1930
+// @version      1.20261120.1930
 // @description  浏览 x.com 时，给 List 1890215711097974970 中的成员：头像加圆环、@用户名后加 ★ 徽章
 // @match        https://x.com/*
 // @match        https://twitter.com/*
 // @run-at       document-idle
 // @grant        none
-// @x-list-hash  23692553ad110fc3
+// @x-list-hash  96eb190781e90d5d
 // @x-list-generator  3
 // @license      MIT
 // ==/UserScript==
 //
 // 本文件由自动任务根据 X List 成员名单生成，请勿手改。
-// 名单：145 个成员，更新于 2026-11-15 19:30
+// 名单：145 个成员，更新于 2026-11-20 19:30
 
 (function () {
     'use strict';
 
     const MEMBER_HASHES = new Set([
+        "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "6ca87c3e82623b5a20b1bf361cf8f1087533cc1c16ec42d294081c202b1e550d",
         "23283c5a6609ee02c140a5d20cdf06db00bb7c2292b301a8f8f43380d8094b92",
         "af917e73e8229acd58daa7702bf93a80411064f03c47db16eff05125f5f9e355",
@@ -30,7 +31,6 @@
         "58e90f17fc48b606fe82dfc86a30c6726a058d0db58ca7a86ff211d97c267fc1",
         "565a55c5e9fe7d73338ec2256d966ecb538be15ee2de96e54e3a035b6ea20165",
         "f345c5662fb8fcaa425b42bb4274e579b28625bb71d4a6503b62b348ccb8cf02",
-        "97990904d36b6643be2f79aa11cf93383e6507bc9fddfa51c62f53998ef3d3b0",
         "d31c685823db5b1ec866663922e3dd878a1ff7af89b847964b05b8daf513234c",
         "cdf30292c9f3ae20f452f4f4f5e4327a9fa74dc20d12d34eb43dfe6c9e63a4d6",
         "c4441393a38ed211e5b2cac820d9c50afb1a59cf5023f231574e4429c14f582a",
@@ -86,6 +86,7 @@
         "76305053d32b1390a05bb780034abc7757170d4bc07d62253068aa4d06e8173e",
         "1cf76aa7081bea18cb89f10e60ce6d009071123894f804d5419a73fa95a6193b",
         "61f6d8ff4d4a509438a5f7377dc9572ade828b179eff900c18a966c2f8d56c43",
+        "04bd1c47f5afcce3d517fb812cf285ec0109a5b742f3f1ce4ef172254946b22b",
         "5e417d3bfe6d329dc66a1e8fd1bf6be99cf54c65b46b7695a9846e6925e4763c",
         "33879ea21adafa0cbc760265117bbfb20bc502450693e16a76c1575396d8f121",
         "de25fd7d10364fc2df313894ce8b7d45b802b8a0a7f6b128a93ffdf7f13f2394",
