@@ -1,19 +1,19 @@
 // ==UserScript==
 // @name         X List 成员标注
 // @namespace    yjli.x.listbadge
-// @version      1.20261201.2024
+// @version      1.20261204.1930
 // @description  浏览 x.com 时，给 List 1890215711097974970 中的成员：头像加圆环、@用户名后加 ★ 徽章
 // @match        https://x.com/*
 // @match        https://twitter.com/*
 // @run-at       document-idle
 // @grant        none
-// @x-list-hash  18fb7916505369ee
+// @x-list-hash  bc9439a76d405892
 // @x-list-generator  3
 // @license      MIT
 // ==/UserScript==
 //
 // 本文件由自动任务根据 X List 成员名单生成，请勿手改。
-// 名单：139 个成员，更新于 2026-12-01 20:24
+// 名单：136 个成员，更新于 2026-12-04 19:30
 
 (function () {
     'use strict';
@@ -66,10 +66,8 @@
         "8b62256ee541ea399a0d6e4ce67176443e47b7a19e8a742fe3ba4a40b96ae116",
         "a871bd57d9b3c37167d2c0d098207e27cded05128c8b053cd23a2dbdfa1dd20f",
         "9eca4e7890eaa326f0abc33a9761a239751a0bfb33537067fc713b53cb2c024e",
-        "98799857854b71166ded74eb83cecbeae9522fd51b25c0d7224bd23edb48f085",
         "f14cae976b6c3a0c45a6487851c8457bf8aab5e01d3f3a608db90efda9db5548",
         "a3b86b5e817564a10213ab02badb84a908bff6511e8ced138c6b529cd7cfd9a0",
-        "61eb25f4c3002fda96b398bd4f70df9ee901615b68f8d7dae9be3b67c481c6af",
         "77d6fa8dc423055a8ba70f1a7979af7d4d4f65bf025fa42af40f67f132a81bb5",
         "dce0c16ef1cfead51521dd95c340b8ff2246e866542996fb4bd39ccdf89bfd69",
         "eed235cfbdbc7b95f2f4eee67000d8ab83b983d4be8633a70010521b89010aca",
@@ -83,15 +81,13 @@
         "76305053d32b1390a05bb780034abc7757170d4bc07d62253068aa4d06e8173e",
         "1cf76aa7081bea18cb89f10e60ce6d009071123894f804d5419a73fa95a6193b",
         "61f6d8ff4d4a509438a5f7377dc9572ade828b179eff900c18a966c2f8d56c43",
-        "04bd1c47f5afcce3d517fb812cf285ec0109a5b742f3f1ce4ef172254946b22b",
+        "7fee68d515745fdef9cb68837c5993cb7681d40e4572ca07c20baada48c64d98",
         "5e417d3bfe6d329dc66a1e8fd1bf6be99cf54c65b46b7695a9846e6925e4763c",
         "33879ea21adafa0cbc760265117bbfb20bc502450693e16a76c1575396d8f121",
         "de25fd7d10364fc2df313894ce8b7d45b802b8a0a7f6b128a93ffdf7f13f2394",
         "ea165b01f0400053109bc2e9f4c4be0e5abca6a4fcbde3cd17b1b123d81515c7",
-        "1eb29a435f0825fae132b4a93cc3a8283972875414a398697a1ef7cafbc94394",
         "44bddcb3019625e0c9242e6cd0df5db89f53a3e914374267b56d967eee104460",
         "bd2487f0e818e22399992b4070db62a46aff56b66e13594a48a5b0814de577af",
-        "33d06780c27b60dcd599222e563a031fc2db8246fe01ef048890674d319923f7",
         "eab12ea3ae6a8c5c6e08989194fc8aa9a308e3b50e9a48f1102621aa3556d17a",
         "3102be60769bfaddccfe82ba5bb9d86f540bee11ef42f612047771eb7b50bd8c",
         "f6a7dc764072575103184e813b080aaf6a531bad0b6dc25ee03f36e15af0eaa3",
@@ -149,6 +145,7 @@
         "e923be23eaa4233b172f31c36caafba077dee278f569805f7eab40836af48098",
         "7a044f67ac5242da4e3ed72645449c268de5547df700df94acf663a75975990c",
         "27204a40309f87b12b8a27e0ef117e4be6bf421ee1aacbb4bd75435ea82f730a",
+        "bc22fcdae12d5785a44bcb607878b07f4c8dda43a06d522674c4fc082fdda4b6",
         "cf2975c819a695106d4e4d4d4f104c5f2d6dd357b364d5e1ae61f46dc4815ab2",
         "28bb25230bb2895518bb84bcb4f73f8a4e0e7de132347684d94fed98bc1b81ce",
         "09b91695ece2a26b98b9da0c717ca1ab29221e772e8a0cb4d791caa7109830d4",
